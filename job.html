@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <head></head>
+    <main>
+        <h1>Job Application: Senior Web Developer</h1>
+        <p>Thank you for your interest in joining our team. Please fill out the application below.</p>
+        <hr>
+        <form>
+            <h2>Personal information</h2>
+            <label for="nm">Full name:</label><br>
+            <input type="text" name="Name" id="nm" placeholder="Amit Kumar">
+
+            <br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" name="Email" id="email" placeholder="ak@gmail.com">
+
+            <br><br>
+            <label for="mb">Phone:</label><br>
+            <input type="tel" name="Mobile" id="mb" maxlength="10" placeholder="1234567890">
+
+            <br><br>
+            <label for="ln">Linkdin Profile URL:</label><br>
+            <input type="text" name="Link" id="ln" placeholder="https://linkedin.com/in/">
+            <br><br>
+            <hr>
+
+
+            <h2>Professional Experience</h2>
+            <label for="re">Upload Your Resume (PDF or DOCX):</label><br>
+            <input type="file" name="File" id="re" accept=".pdf,.DOCX">
+
+            <br><br>
+            <label for="te">Cover Letter:</label><br>
+            <textarea name="Letter" id="te" rows="5" cols="30" placeholder="Tell us why you're a great fit for this role..."></textarea>
+
+            <br><br>
+            <label for="ex">Years of Professional Experience:</label><br>
+            <input type="number" name="Experience" id="ex" min="1" max="10" placeholder="5">
+
+            <br><br>
+            <label for="da">Earliest Possible Start Date:</label><br>
+            <input type="date" name="DOB" id="da" min="2000-01-01" max="2006-12-31">
+            <br><br>
+            <hr>
+
+
+            <h2>Skills & Availability</h2>
+            <label>Primary Skillset (Choose One):</label>
+            <br>
+
+            <input type="radio" name="Skill" id="fd" value="Frontend Developer">
+            <label for="fd">Frontend Development</label>
+            <br>
+
+            <input type="radio" name="Skill" id="bd" value="Backend Developer">
+            <label for="bd">Backend Developmentr</label>
+            <br>
+
+            <input type="radio" name="Skill" id="ffd" value="Full Stack Developer">
+            <label for="ffd">Full Stack Development</label>
+
+
+            <br><br>
+            <label>Additional Skills (Select all that apply):</label>
+            <br>
+
+            <input type="checkbox" name="Skills" id="d" value="React">
+            <label for="d">React</label>
+            <br>
+
+            <input type="checkbox" name="Skills" id="b" value="Node.js">
+            <label for="b">Node.js</label>
+            <br>
+
+            <input type="checkbox" name="Skills" id="ff" value="Database Management">
+            <label for="ff">Database Management</label>
+            <br>
+
+            <input type="checkbox" name="Skills" id="fff" value="Cloud/DevOps">
+            <label for="fff">Cloud/DevOps</label>
+
+
+            <br><br>
+            <label for="wk">Preferred Work Type</label><br>
+            <select name="Work" id="wk">
+                <option>Choose</option>
+                <option value="Full-Time">Full-Time</option>
+                <option value="Half-Time">Half-Time</option>
+                <option value="Work From Home">Work From Home</option>
+            </select>
+            <br><br>
+            <hr>
+
+            <h2>Final Confirmation</h2>
+            <input type="checkbox" name="conf" id="cnf" value="Final">
+            <label for="cnf">I am legally authorized to work in this company.</label>
+            <br><br>
+
+            <label for="here">How did you here about us?</label><br>
+            <input type="text" name="Here" id="here" placeholder="Eg. Linkedin, Company">
+
+            <br><br>
+            <button type="submit">Submit Application</button>
+            <button type="reset">Clear Form</button>
+            
+        </form>
+    </main>
+    <footer></footer>
+</body>
+</html>
